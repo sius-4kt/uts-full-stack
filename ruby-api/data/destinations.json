@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "slug": "raja-ampat",
+    "title": "Raja Ampat Escape",
+    "location": "Papua Barat Daya",
+    "category": "Bahari",
+    "duration": "4 hari 3 malam",
+    "price": 4800000,
+    "rating": 4.9,
+    "summary": "Paket island hopping, snorkeling, dan sunset deck di surga laut Indonesia."
+  },
+  {
+    "id": 2,
+    "slug": "bromo-midnight",
+    "title": "Bromo Midnight Tour",
+    "location": "Jawa Timur",
+    "category": "Gunung",
+    "duration": "2 hari 1 malam",
+    "price": 1350000,
+    "rating": 4.8,
+    "summary": "Sunrise Penanjakan, lautan pasir, dan kawah Bromo dengan itinerary efisien."
+  },
+  {
+    "id": 3,
+    "slug": "ubud-wellness",
+    "title": "Ubud Wellness Stay",
+    "location": "Bali",
+    "category": "Budaya",
+    "duration": "3 hari 2 malam",
+    "price": 2750000,
+    "rating": 4.7,
+    "summary": "Retreat santai dengan rice terrace walk, kelas memasak, dan yoga pagi."
+  }
+]
